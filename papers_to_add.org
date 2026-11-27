@@ -1,0 +1,8 @@
+* Presentations
+- Small-Field Beam Modeling in Halcyon: Findings on Output Factors and Beam Scanning Profiles
+- Template-Based Dynamic Modulated Arc Therapy for Multiple Brain Metastases on a Dual-Layer Multileaf Collimator Linac: Plan Quality, Delivery Verification, and a Benchmarking Dataset
+-
+  Multi-Institutional Evaluation of Reference Output Calibration for a Novel C-Arm Linear Accelerator with a Nonstandard Reference Field
+- 
+
+  

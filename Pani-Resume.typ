@@ -25,32 +25,34 @@
       institution: [Washington University in St. Louis],
       location: "St. Louis, Missouri",
       date: "2023 - Current",
-      description: [
-        - Independently perform machine QA for a Varian TrueBeam and Siemens CT.
-        - Assists in performing Annual QA for a Varian TrueBeam including recommendations from TG-142 and TG-51.
-        - Generate patient specific QA for IMRT and SBRT photon treatment plans with Eclipse including ion chamber and portal dosimetry for photon.
-        - Generated patient specific QA for proton treatment plans with Raystation, including for ion chamber, surface dose plane, and depth dose plane measurements.
-        - Develop a web-based chart checking script for proton therapy using the Raystation Python API.
-        - Investigate methods of 3D surface scanning for clinical use using LIDAR and laser scanning.
-        - Automate simulated phantom generation and CT generation using Python and the XCAT Phantom.
-        - Built Excel tools to streamline creation of Patient Specific QA task emails.
-        - Mentored project to rewrite an excel generator for Patient Specific QA in Python.
-        - Assisted in commissioning of a Varian Halcyon linear.
-        - Contribute to open source software, including pylinac and the Core Imaging Library. 
-        - Automated highly sampled output factor measurements using Sun Nuclear PC Electrometer, reducing the measurement time from 2 hours to 40 minutes. 
-        - Performed data collection for multiple research projects on the novel Varian Accela.
-            - Developed Python tools to generate dicom radiation plans and developer mode XMLs for this machine.
-            - Generating Varian Developer Mode XML files to collect highly sampled Winston Lutz measurements for longitudinal QA, reducing time from 4 hours to 1 hour per collection.
-            - Characterization of ion chamber recombination factors over multiple detectors.
-            - Improved efficiency of cross-institutional DLG measurements using the SNC PC Electrometer.
-            - Evaluated recombination effect in DLG measurements.
-            - Performed longitudinal daily QA using MPC, MaximQA, and SNC Daily QA.
-            - Performed SRS QA using the SNC Mapcheck, Film, and the W2 detector for dosimetric evaluation of Neo Arc.
-            - Performed TG-51 measurements for cross-institutional evaluation of output on the Accela.
-            - Designed and performed measurements for Jaffe plots to evaluate Sun Nuclear detector performance.
-       - Performed commissioning for 2 Varian Accelas.
-            - Collected beam scanning data using a large number of detectors.
-            - Streamlined commissioning using automated dicom radiation plans and the SNC PC Electrometer. 
+        description: [
+            
+            Clinical Experience
+            - Independently perform machine QA for a Varian TrueBeam and Siemens CT.
+            - Assists in performing Annual QA for a Varian TrueBeam including recommendations from TG-142 and TG-51.
+            - Generate patient specific QA for IMRT and SBRT photon treatment plans with Eclipse including ion chamber and portal dosimetry for photon.
+            - Generated patient specific QA for proton treatment plans with Raystation, including for ion chamber, surface dose plane, and depth dose plane measurements.
+            - Built Excel tools with Power Automate to streamline creation of Patient Specific QA task emails.
+            - Mentored project to rewrite an excel generator for Patient Specific QA in Python.
+            - Assisted in commissioning of a Varian Halcyon linear under supervision of a medical physicist.
+            - Assisted in commissioning for 2 Varian Accelas.
+                - Collected beam scanning data using a large number of detectors.
+                - Streamlined commissioning using automated dicom radiation plans and the SNC PC Electrometer. 
+            Research
+            - Automated highly sampled output factor measurements using Sun Nuclear PC Electrometer, reducing the measurement time from 2 hours to 40 minutes. 
+            - Contribute to open source software, including pylinac and the Core Imaging Library. 
+            - Investigate methods of 3D surface scanning for clinical use using LIDAR and laser scanning.
+            - Automate simulated phantom generation and CT generation using Python and the XCAT Phantom.
+            - Performed data collection for multiple research projects on the novel Varian Accela.
+                - Developed Python tools to generate dicom radiation plans and developer mode XMLs for this machine.
+                - Generating Varian Developer Mode XML files to collect highly sampled Winston Lutz measurements for longitudinal QA, reducing time from 4 hours to 1 hour per collection.
+                - Characterization of ion chamber recombination factors over multiple detectors.
+                - Improved efficiency of cross-institutional DLG measurements using the SNC PC Electrometer.
+                - Evaluated recombination effect in DLG measurements.
+                - Performed longitudinal daily QA using MPC, MaximQA, and SNC Daily QA.
+                - Performed SRS QA using the SNC Mapcheck, Film, and the W2 detector for dosimetric evaluation of Neo Arc.
+                - Performed TG-51 measurements for cross-institutional evaluation of output on the Accela.
+                - Designed and performed measurements for Jaffe plots to evaluate Sun Nuclear detector performance.
             
       ],
     )
@@ -99,12 +101,35 @@
 
   ],
 
-  section-block("publications", title: "Publications", separator: false)[
-    + @poster_presentation
-    + @Leland_Fang_Pani_Venturini_Locatelli_Di_Fulvio_2024
-  ],
+    section-block("publications", title: "Publications", separator: false)[
+        #show "Satwik Pani": strong
+        #show "Pani, S.": strong
+        === In Review
+        + @ndimoforchoforRevisedIonrecombinationParametersa
+        + @thomasr.mazurMultiInstitutionalConsistencyReference
+        + @brianwolthuisEfficientValidationPhoton
+        === Published
+        + @johnlelandEnablingPulseShape2024
 
-  section-block("skills", title: "Skills")[
+
+  ],
+    
+    section-block("abstracts", title: "Abstracts", separator: false)[
+        #show "Satwik Pani": strong
+        #show "Pani, S.": strong
+        === In Review
+        + @xiaodongneozhaoTemplateBasedDynamicModulated
+        === Published
+        + @yoichiwatanabeEstimationBrainTumors2025
+        +  @xiaodongzhaoSmallFieldBeamModeling2025
+        + @salehFeasibilityLaserScanning2024
+
+
+
+  ],
+  
+    section-block("skills", title: "Skills")[
+    
     #oneline-title-item(
       title: "Programming",
       content: [Python, Rust, Embedded, Sensors],
@@ -120,9 +145,10 @@
   ],
 )
 
-#let section-order = ("education", "experience", "publications", "skills")
+#let section-order = ("education", "experience", "publications", "abstracts", "skills")
 
 #render-sections(sections: sections, order: section-order, include-remaining: false)
 
+
 #show bibliography: none
-#bibliography("bib.bib", style: "chicago-author-date")
+#bibliography("bib.bib", style: "elsevier-harvard")
